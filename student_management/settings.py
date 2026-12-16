@@ -4,7 +4,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 SECRET_KEY = "django-insecure-development-only-change-this-key"
 DEBUG = True
-ALLOWED_HOSTS = ['.vercel.app']  # vercel is free host 
+ALLOWED_HOSTS = ["studentmanagementdjangoproject.vercel.app",]  # vercel is free host 
 
 INSTALLED_APPS = [
     "django.contrib.admin",
